@@ -1,0 +1,4 @@
+layer,top_km,bottom_km,vp_km_s,rho_Mg_m3,source
+Upper crust,0,20,5.8,2.72,"Kennett et al. 1995 Table 3"
+Lower crust,20,35,6.5,2.92,"Kennett et al. 1995 Table 3"
+Upper mantle,35,65,8.04,3.32,"Kennett et al. 1995 Table 3 value at 35 km, held constant to 65 km"
